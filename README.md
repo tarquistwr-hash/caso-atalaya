@@ -83,7 +83,7 @@ RSC-025 Cumple cobertura de los dominios aplicables
 | Si tienes | Lee |
 |---|---|
 | Para situarte | [La ficha del escenario](docs/escenario/00_escenario_caso_convergente.md): la familia, su patrimonio y quién la protege |
-| 5 minutos | [Informe ejecutivo para la propiedad](deliverables/fase1/vigente/SGSIINF001_Informe_Ejecutivo_Propiedad_v2_0.pdf) |
+| 5 minutos | [Informe ejecutivo para la propiedad](deliverables/fase1/vigente/SGSIINF001_Informe_Ejecutivo_Propiedad_v2_1.pdf) |
 | 10 minutos | [La regla de convergencia](docs/fase1-iso27001/regla_convergencia.md) y [la cadena del riesgo principal](docs/fase1-iso27001/cadena_rsc001.md) |
 | Más tiempo | [Decisiones de diseño y su porqué](docs/fase1-iso27001/decisiones.md) |
 | Interés en un documento concreto | [Contenido detallado](docs/fase1-iso27001/contenido.md) y [todos los entregables](deliverables/fase1/README.md) |

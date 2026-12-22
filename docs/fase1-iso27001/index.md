@@ -1,6 +1,6 @@
 # Fase 1 — SGSI ISO/IEC 27001 · Índice de la documentación
 
-**Estado: línea base 2.0, aprobada por el Comité de Seguridad Convergente el 13/11/2026** (aprobación dentro del escenario ficticio). Diecinueve documentos vigentes y uno, el anexo del proveedor informático, en Borrador hasta su firma. Los documentos formales, en Word o Excel y en PDF, están en [`deliverables/fase1/vigente/`](../../deliverables/fase1/README.md). Este índice explica qué hace cada pieza y en qué orden leerla.
+**Estado: revisión editorial 2.1, aprobada por el Comité de Seguridad Convergente el 22/12/2026** (aprobación dentro del escenario ficticio). Es la línea base 2.0 de 13/11/2026 con los textos acortados. Diecinueve documentos vigentes y uno, el anexo del proveedor informático, en Borrador hasta su firma. Los documentos formales, en Word o Excel y en PDF, están en [`deliverables/fase1/vigente/`](../../deliverables/fase1/README.md). Este índice explica qué hace cada pieza y en qué orden leerla.
 
 > **El sistema está en implantación, no operado.** Los datos de estado de los controles son los del corte de 24/07/2026, confirmados sin variación el 13/11/2026: ningún control del registro de riesgos ha alcanzado el estado IMPLEMENTADO y, aplicando literalmente la definición de cobertura efectiva de la metodología, ningún escenario la alcanza todavía. Un sistema que presume de una regla verificable tiene que decir cuándo aún no la cumple.
 
@@ -10,11 +10,11 @@
 
 ## Orden de lectura recomendado
 
-Si solo vas a leer tres cosas: el [escenario](../escenario/00_escenario_caso_convergente.md), las [decisiones de diseño](decisiones.md) y el [informe ejecutivo para la propiedad](../../deliverables/fase1/vigente/SGSIINF001_Informe_Ejecutivo_Propiedad_v2_0.pdf). Ahí está el caso; el resto es el sistema.
+Si solo vas a leer tres cosas: el [escenario](../escenario/00_escenario_caso_convergente.md), las [decisiones de diseño](decisiones.md) y el [informe ejecutivo para la propiedad](../../deliverables/fase1/vigente/SGSIINF001_Informe_Ejecutivo_Propiedad_v2_1.pdf). Ahí está el caso; el resto es el sistema.
 
 Si quieres ver la regla funcionando en lugar de leerla, el validador está en [`tool/convergence-check/`](../../tool/convergence-check/README.md): lee el registro de riesgos exportado a CSV y devuelve, escenario a escenario, si alcanza cobertura efectiva en sus dominios aplicables.
 
-Qué se aprobó al cerrar la fase y qué cambió respecto de las entregas anteriores: [línea base de cierre de la Fase 1](linea_base_2026-11-13.md).
+Qué se aprobó al cerrar la fase y qué cambió respecto de las entregas anteriores: [línea base de cierre de la Fase 1](linea_base_2026-11-13.md). Qué acortó la versión 2.1: [revisión editorial de 22/12/2026](revision_editorial_2026-12-22.md).
 
 ## Documentos del sistema
 
@@ -24,13 +24,13 @@ Qué se aprobó al cerrar la fase y qué cambió respecto de las entregas anteri
 | SGSI-DOC-001 | Contexto y alcance | Qué protege el SGSI y qué deja fuera, con cada exclusión justificada. Diez interfaces donde el sistema se juega la eficacia: cada escenario del registro cita al menos una, y ninguna se queda sin escenario que la ponga a prueba |
 | SGSI-DOC-002 | Control documental | Codificación, versionado, estados y los cuatro niveles de clasificación. La regla que más se usa: rutinas de la familia = Restringida, siempre. Plazos de retención de los registros con datos personales |
 | SGSI-DOC-003 | Política de seguridad | Política en dos niveles: la declaración de una página que el principal entiende y firma, y el desarrollo aprobado por delegación. Distingue el Responsable del SGSI (ISO 27001) del Responsable del Tratamiento (RGPD) |
-| SGSI-DOC-004 | Metodología de riesgos | Evaluación por escenarios narrados como cadenas, con MAGERIT, FAIR y las listas de comprobación descartados por escrito. Regla del máximo, matriz 4×4, probabilidad por exposición acumulada y la regla de cobertura por dominios aplicables, que es la que ejecuta el validador. Anexo B: el cuasi-incidente resuelto como ejemplo |
+| SGSI-DOC-004 | Metodología de riesgos | Evaluación por escenarios narrados como cadenas, con MAGERIT, FAIR y las listas de comprobación descartados por escrito. Regla del máximo, matriz 4×4, probabilidad por exposición acumulada y la regla de cobertura por dominios aplicables, que es la que ejecuta el validador. El cuasi-incidente resuelto como ejemplo está en [cadena_rsc001.md](cadena_rsc001.md) |
 | SGSI-DOC-005 | Objetivos 2026-27 | Doce objetivos medibles. Los siete primeros miden implantación; los cinco últimos, ejecución sostenida. Dos indicadores miden fricción en lugar de cumplimiento |
 | SGSI-DOC-006 | Terceros y círculo de confianza | Niveles T1-T3 por acceso real, no por vínculo. Planificación previa de obras y contratas. Y una sección donde la política declara su propio límite: los invitados de la familia no son terceros contractuales, y por ahí entró el cuasi-incidente |
 | SGSI-DOC-007 | Verificación de órdenes | Seis reglas antifraude —la central: la voz no verifica nada— y cinco reglas para el dinero en efectivo, que no viajaba por ningún canal verificable |
 | SGSI-DOC-008 | Seguridad en viajes | Necesidad de conocer por tramos, publicación diferida en lugar de prohibición, evaluación del destino antes de la reserva y los trayectos diarios |
 | SGSI-DOC-009 | Incidentes convergentes | El cuaderno único de indicios físicos y digitales y la revisión semanal de correlación. La inejecución de un control es un evento, no una incidencia laboral |
-| SGSI-DOC-010 | Auditoría, revisión y mejora | Evaluación del desempeño diseñada sin fingir ejecuciones: auditoría externalizada, revisión anual con la propiedad, cinco mediciones (cláusula 9.1) y la sección 4, con la deuda de diseño y las no conformidades registradas |
+| SGSI-DOC-010 | Auditoría, revisión y mejora | Evaluación del desempeño diseñada sin fingir ejecuciones: auditoría externalizada, revisión anual con la propiedad, cinco mediciones (cláusula 9.1) y las reglas de deuda de diseño y no conformidades, cuyas entradas están en SGSI-REG-006 |
 | SGSI-DOC-011 | Ponderación del interés legítimo | Necesidad, proporcionalidad y ponderación de los cuatro tratamientos con mayor intensidad de vigilancia: videovigilancia, contratas, visitas y cuaderno de indicios |
 | SGSI-DOC-012 | Evaluación de impacto (EIPD) | Riesgo desde el lado del interesado, con escala propia y no la matriz patrimonial. Tres riesgos Altos que conservan su nivel mientras no se justifique reducirlo |
 | SGSI-INF-001 | Informe ejecutivo para la propiedad | El sistema entero en lenguaje llano: lo único que la propiedad necesita leer |

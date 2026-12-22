@@ -49,6 +49,7 @@ Ficheros, versiones y estado: [tabla de entregables](../../deliverables/fase1/RE
 ## Estado del sistema
 
 - **Línea base 2.0, aprobada el 13/11/2026.** Diecinueve documentos vigentes; el anexo del proveedor informático, en Borrador hasta su firma. Qué se aprobó y qué cambió: [línea base de cierre de la Fase 1](linea_base_2026-11-13.md).
+- **Revisión editorial 2.1, aprobada el 22/12/2026.** Los mismos diecinueve documentos, con los textos acortados y sin cambio en el estado del caso: [qué cambió](revision_editorial_2026-12-22.md).
 - **En implantación.** Los datos de estado de los controles son los del corte de 24/07/2026, confirmados sin variación el 13/11/2026: ningún control del registro está implantado, y por tanto ningún escenario alcanza todavía cobertura efectiva. El sistema lo dice en lugar de disimularlo.
 - **Plazos.** Los de los planes de tratamiento y los objetivos se cuentan desde la replanificación de 13/11/2026. Los de la deuda de diseño y las no conformidades son fechas ciertas y están en SGSI-REG-006.
 - **Qué es ficción y qué no se simula.** Las sesiones del Comité y sus aprobaciones son decisiones narrativas del escenario, igual que la familia. Lo que no se simula son las evidencias de operación: no hay actas con contenido, informes de auditoría, registros de cierre ni formación impartida, porque nada de eso ha ocurrido.
@@ -70,6 +71,7 @@ Las entregas anteriores a la línea base se conservan en [`deliverables/fase1/hi
 │       ├── contenido.md                  ← este detalle de capas, documentos y estado
 │       ├── decisiones.md                 ← las decisiones de diseño y su porqué
 │       ├── linea_base_2026-11-13.md      ← qué se aprobó al cerrar la Fase 1 y qué cambió
+│       ├── revision_editorial_2026-12-22.md ← qué acortó la versión 2.1
 │       ├── cadena_rsc001.md              ← el riesgo estrella, dibujado
 │       ├── mapa_interfaces.md            ← las diez interfaces del alcance, dibujadas
 │       ├── regla_convergencia.md         ← la regla de convergencia como árbol de decisión
@@ -77,7 +79,7 @@ Las entregas anteriores a la línea base se conservan en [`deliverables/fase1/hi
 │       └── historial/                    ← notas de las revisiones anteriores a la línea base
 ├── deliverables/fase1/
 │   ├── README.md                         ← tabla de los veinte documentos vigentes
-│   ├── vigente/                          ← línea base 2.0: Word/Excel editables y su PDF
+│   ├── vigente/                          ← versión 2.1: Word/Excel editables y su PDF
 │   └── historico/                        ← entregas anteriores, obsoletas
 └── tool/convergence-check/               ← capa 2: el validador
     ├── project.py

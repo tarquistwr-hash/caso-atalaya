@@ -1,6 +1,6 @@
 # RSC-001 — La cadena, eslabón a eslabón
 
-Diagrama de apoyo de SGSI-DOC-004 (Anexo B) y de SGSI-REG-001. Estado de los controles a fecha de corte, 24/07/2026: se distingue el tratamiento diseñado de su eficacia, que no está acreditada.
+Diagrama de apoyo de SGSI-DOC-004 §5 y de SGSI-REG-001. Estado de los controles a fecha de corte, 24/07/2026: se distingue el tratamiento diseñado de su eficacia, que no está acreditada.
 
 El riesgo que originó el SGSI, dibujado como lo trata la metodología (SGSI-DOC-004): una cadena de seis eslabones que cruza los dominios digital, organizativo y físico, con cada control del plan de tratamiento situado sobre el eslabón que rompe.
 

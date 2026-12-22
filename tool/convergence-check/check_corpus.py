@@ -13,8 +13,8 @@ from project import cargar, clasificacion, ESCALAS
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 ENTREGA = ROOT / "deliverables/fase1/vigente"
-REG = ENTREGA / "SGSIREG001002_Registro_y_Plan_Riesgos_v2_0.xlsx"
-SOA = ENTREGA / "SGSIREG003_Declaracion_Aplicabilidad_v2_0.xlsx"
+REG = ENTREGA / "SGSIREG001002_Registro_y_Plan_Riesgos_v2_1.xlsx"
+SOA = ENTREGA / "SGSIREG003_Declaracion_Aplicabilidad_v2_1.xlsx"
 RFIELDS = ["codigo", "titulo", "dominios", *ESCALAS, "propietario", "justificacion_dominios"]
 CFIELDS = ["id_control", "id_riesgo", "descripcion", "dominio", "estado", "evidencia", "periodicidad_dias", "fecha_ultima_verificacion", "alcance_cobertura", "condicion"]
 SIMULADOS = {"estado", "evidencia", "fecha_ultima_verificacion"}

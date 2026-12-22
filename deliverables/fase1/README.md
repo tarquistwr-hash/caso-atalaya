@@ -1,31 +1,31 @@
 # Entregables de la Fase 1 — SGSI ISO/IEC 27001
 
-**Línea base 2.0, aprobada por el Comité de Seguridad Convergente el 13/11/2026** (aprobación dentro del escenario ficticio). Veinte documentos: diecinueve vigentes y uno en Borrador a la espera de firma. Todos están en [`vigente/`](vigente/), cada uno con su fichero editable (Word o Excel) y su PDF.
+**Revisión editorial 2.1 de la línea base, aprobada por el Comité de Seguridad Convergente el 22/12/2026** (aprobación dentro del escenario ficticio). Acorta los textos de la línea base 2.0 sin cambiar el estado del caso, que sigue siendo el de 13/11/2026. Veinte documentos: diecinueve vigentes y uno en Borrador a la espera de firma. Todos están en [`vigente/`](vigente/), cada uno con su fichero editable (Word o Excel) y su PDF.
 
 | Código | Documento | Versión | Estado | Clasificación | Ficheros |
 |---|---|---|---|---|---|
-| SGSI-DOC-001 | Contexto de la organización y alcance | 2.0 | Vigente | Interna | [PDF](vigente/SGSIDOC001_Contexto_y_Alcance_v2_0.pdf) · [Word](vigente/SGSIDOC001_Contexto_y_Alcance_v2_0.docx) |
-| SGSI-DOC-002 | Control de la información documentada | 2.0 | Vigente | Interna | [PDF](vigente/SGSIDOC002_Control_Documental_v2_0.pdf) · [Word](vigente/SGSIDOC002_Control_Documental_v2_0.docx) |
-| SGSI-DOC-003 | Política de seguridad de la información | 2.0 | Vigente | Interna | [PDF](vigente/SGSIDOC003_Politica_Seguridad_Informacion_v2_0.pdf) · [Word](vigente/SGSIDOC003_Politica_Seguridad_Informacion_v2_0.docx) |
-| SGSI-DOC-004 | Metodología de gestión de riesgos | 2.0 | Vigente | Interna | [PDF](vigente/SGSIDOC004_Metodologia_Gestion_Riesgos_v2_0.pdf) · [Word](vigente/SGSIDOC004_Metodologia_Gestion_Riesgos_v2_0.docx) |
-| SGSI-DOC-005 | Objetivos de seguridad 2026-27 | 2.0 | Vigente | Interna | [PDF](vigente/SGSIDOC005_Objetivos_Seguridad_v2_0.pdf) · [Word](vigente/SGSIDOC005_Objetivos_Seguridad_v2_0.docx) |
-| SGSI-DOC-006 | Terceros y círculo de confianza | 2.0 | Vigente | Interna | [PDF](vigente/SGSIDOC006_Terceros_Circulo_Confianza_v2_0.pdf) · [Word](vigente/SGSIDOC006_Terceros_Circulo_Confianza_v2_0.docx) |
-| SGSI-DOC-007 | Verificación de órdenes financieras | 2.0 | Vigente | Interna | [PDF](vigente/SGSIDOC007_Verificacion_Ordenes_v2_0.pdf) · [Word](vigente/SGSIDOC007_Verificacion_Ordenes_v2_0.docx) |
-| SGSI-DOC-008 | Seguridad en viajes y desplazamientos | 2.0 | Vigente | Interna | [PDF](vigente/SGSIDOC008_Seguridad_Viajes_v2_0.pdf) · [Word](vigente/SGSIDOC008_Seguridad_Viajes_v2_0.docx) |
-| SGSI-DOC-009 | Gestión de incidentes convergentes | 2.0 | Vigente | Interna | [PDF](vigente/SGSIDOC009_Gestion_Incidentes_v2_0.pdf) · [Word](vigente/SGSIDOC009_Gestion_Incidentes_v2_0.docx) |
-| SGSI-DOC-010 | Auditoría, revisión por la dirección y mejora | 2.0 | Vigente | Confidencial | [PDF](vigente/SGSIDOC010_Auditoria_Revision_Mejora_v2_0.pdf) · [Word](vigente/SGSIDOC010_Auditoria_Revision_Mejora_v2_0.docx) |
-| SGSI-DOC-011 | Ponderación del interés legítimo (RGPD art. 6.1.f) | 2.0 | Vigente | Confidencial | [PDF](vigente/SGSIDOC011_Ponderacion_Interes_Legitimo_v2_0.pdf) · [Word](vigente/SGSIDOC011_Ponderacion_Interes_Legitimo_v2_0.docx) |
-| SGSI-DOC-012 | Evaluación de impacto en protección de datos (RGPD art. 35) | 2.0 | Vigente | Confidencial | [PDF](vigente/SGSIDOC012_EIPD_v2_0.pdf) · [Word](vigente/SGSIDOC012_EIPD_v2_0.docx) |
-| SGSI-INF-001 | Informe ejecutivo para la propiedad | 2.0 | Vigente | Confidencial | [PDF](vigente/SGSIINF001_Informe_Ejecutivo_Propiedad_v2_0.pdf) · [Word](vigente/SGSIINF001_Informe_Ejecutivo_Propiedad_v2_0.docx) |
+| SGSI-DOC-001 | Contexto de la organización y alcance | 2.1 | Vigente | Interna | [PDF](vigente/SGSIDOC001_Contexto_y_Alcance_v2_1.pdf) · [Word](vigente/SGSIDOC001_Contexto_y_Alcance_v2_1.docx) |
+| SGSI-DOC-002 | Control de la información documentada | 2.1 | Vigente | Interna | [PDF](vigente/SGSIDOC002_Control_Documental_v2_1.pdf) · [Word](vigente/SGSIDOC002_Control_Documental_v2_1.docx) |
+| SGSI-DOC-003 | Política de seguridad de la información | 2.1 | Vigente | Interna | [PDF](vigente/SGSIDOC003_Politica_Seguridad_Informacion_v2_1.pdf) · [Word](vigente/SGSIDOC003_Politica_Seguridad_Informacion_v2_1.docx) |
+| SGSI-DOC-004 | Metodología de gestión de riesgos | 2.1 | Vigente | Interna | [PDF](vigente/SGSIDOC004_Metodologia_Gestion_Riesgos_v2_1.pdf) · [Word](vigente/SGSIDOC004_Metodologia_Gestion_Riesgos_v2_1.docx) |
+| SGSI-DOC-005 | Objetivos de seguridad 2026-27 | 2.1 | Vigente | Interna | [PDF](vigente/SGSIDOC005_Objetivos_Seguridad_v2_1.pdf) · [Word](vigente/SGSIDOC005_Objetivos_Seguridad_v2_1.docx) |
+| SGSI-DOC-006 | Terceros y círculo de confianza | 2.1 | Vigente | Interna | [PDF](vigente/SGSIDOC006_Terceros_Circulo_Confianza_v2_1.pdf) · [Word](vigente/SGSIDOC006_Terceros_Circulo_Confianza_v2_1.docx) |
+| SGSI-DOC-007 | Verificación de órdenes financieras | 2.1 | Vigente | Interna | [PDF](vigente/SGSIDOC007_Verificacion_Ordenes_v2_1.pdf) · [Word](vigente/SGSIDOC007_Verificacion_Ordenes_v2_1.docx) |
+| SGSI-DOC-008 | Seguridad en viajes y desplazamientos | 2.1 | Vigente | Interna | [PDF](vigente/SGSIDOC008_Seguridad_Viajes_v2_1.pdf) · [Word](vigente/SGSIDOC008_Seguridad_Viajes_v2_1.docx) |
+| SGSI-DOC-009 | Gestión de incidentes convergentes | 2.1 | Vigente | Interna | [PDF](vigente/SGSIDOC009_Gestion_Incidentes_v2_1.pdf) · [Word](vigente/SGSIDOC009_Gestion_Incidentes_v2_1.docx) |
+| SGSI-DOC-010 | Auditoría, revisión por la dirección y mejora | 2.1 | Vigente | Confidencial | [PDF](vigente/SGSIDOC010_Auditoria_Revision_Mejora_v2_1.pdf) · [Word](vigente/SGSIDOC010_Auditoria_Revision_Mejora_v2_1.docx) |
+| SGSI-DOC-011 | Ponderación del interés legítimo (RGPD art. 6.1.f) | 2.1 | Vigente | Confidencial | [PDF](vigente/SGSIDOC011_Ponderacion_Interes_Legitimo_v2_1.pdf) · [Word](vigente/SGSIDOC011_Ponderacion_Interes_Legitimo_v2_1.docx) |
+| SGSI-DOC-012 | Evaluación de impacto en protección de datos (RGPD art. 35) | 2.1 | Vigente | Confidencial | [PDF](vigente/SGSIDOC012_EIPD_v2_1.pdf) · [Word](vigente/SGSIDOC012_EIPD_v2_1.docx) |
+| SGSI-INF-001 | Informe ejecutivo para la propiedad | 2.1 | Vigente | Confidencial | [PDF](vigente/SGSIINF001_Informe_Ejecutivo_Propiedad_v2_1.pdf) · [Word](vigente/SGSIINF001_Informe_Ejecutivo_Propiedad_v2_1.docx) |
 | SGSI-ACU-004 | Anexo de encargo del tratamiento con el MSP (RGPD art. 28) | 0.3 | Borrador | Confidencial | [PDF](vigente/SGSIACU004_Anexo_MSP_v0_3.pdf) · [Word](vigente/SGSIACU004_Anexo_MSP_v0_3.docx) |
-| SGSI-REG-001/002 | Registro de riesgos y plan de tratamiento | 2.0 | Vigente | Restringida | [PDF](vigente/SGSIREG001002_Registro_y_Plan_Riesgos_v2_0.pdf) · [Excel](vigente/SGSIREG001002_Registro_y_Plan_Riesgos_v2_0.xlsx) |
-| SGSI-REG-003 | Declaración de Aplicabilidad | 2.0 | Vigente | Interna | [PDF](vigente/SGSIREG003_Declaracion_Aplicabilidad_v2_0.pdf) · [Excel](vigente/SGSIREG003_Declaracion_Aplicabilidad_v2_0.xlsx) |
-| SGSI-REG-004 | Cuaderno único de indicios | 2.0 | Vigente | Confidencial | [PDF](vigente/SGSIREG004_Cuaderno_Indicios_v2_0.pdf) · [Excel](vigente/SGSIREG004_Cuaderno_Indicios_v2_0.xlsx) |
-| SGSI-REG-005 | Registro de requisitos legales | 2.0 | Vigente | Interna | [PDF](vigente/SGSIREG005_Registro_Requisitos_Legales_v2_0.pdf) · [Excel](vigente/SGSIREG005_Registro_Requisitos_Legales_v2_0.xlsx) |
-| SGSI-REG-006 | No conformidades y deuda de diseño | 2.0 | Vigente | Confidencial | [PDF](vigente/SGSIREG006_No_Conformidades_v2_0.pdf) · [Excel](vigente/SGSIREG006_No_Conformidades_v2_0.xlsx) |
-| SGSI-REG-008 | Registro de Actividades de Tratamiento (RGPD art. 30) | 2.0 | Vigente | Confidencial | [PDF](vigente/SGSIREG008_Registro_Actividades_Tratamiento_v2_0.pdf) · [Excel](vigente/SGSIREG008_Registro_Actividades_Tratamiento_v2_0.xlsx) |
+| SGSI-REG-001/002 | Registro de riesgos y plan de tratamiento | 2.1 | Vigente | Restringida | [PDF](vigente/SGSIREG001002_Registro_y_Plan_Riesgos_v2_1.pdf) · [Excel](vigente/SGSIREG001002_Registro_y_Plan_Riesgos_v2_1.xlsx) |
+| SGSI-REG-003 | Declaración de Aplicabilidad | 2.1 | Vigente | Interna | [PDF](vigente/SGSIREG003_Declaracion_Aplicabilidad_v2_1.pdf) · [Excel](vigente/SGSIREG003_Declaracion_Aplicabilidad_v2_1.xlsx) |
+| SGSI-REG-004 | Cuaderno único de indicios | 2.1 | Vigente | Confidencial | [PDF](vigente/SGSIREG004_Cuaderno_Indicios_v2_1.pdf) · [Excel](vigente/SGSIREG004_Cuaderno_Indicios_v2_1.xlsx) |
+| SGSI-REG-005 | Registro de requisitos legales | 2.1 | Vigente | Interna | [PDF](vigente/SGSIREG005_Registro_Requisitos_Legales_v2_1.pdf) · [Excel](vigente/SGSIREG005_Registro_Requisitos_Legales_v2_1.xlsx) |
+| SGSI-REG-006 | No conformidades y deuda de diseño | 2.1 | Vigente | Confidencial | [PDF](vigente/SGSIREG006_No_Conformidades_v2_1.pdf) · [Excel](vigente/SGSIREG006_No_Conformidades_v2_1.xlsx) |
+| SGSI-REG-008 | Registro de Actividades de Tratamiento (RGPD art. 30) | 2.1 | Vigente | Confidencial | [PDF](vigente/SGSIREG008_Registro_Actividades_Tratamiento_v2_1.pdf) · [Excel](vigente/SGSIREG008_Registro_Actividades_Tratamiento_v2_1.xlsx) |
 
-**Cómo leerlos.** El [índice comentado](../../docs/fase1-iso27001/index.md) explica para qué existe cada pieza y en qué orden leerlas. Qué se aprobó en la línea base y qué cambió respecto de las entregas anteriores: [línea base de cierre de la Fase 1](../../docs/fase1-iso27001/linea_base_2026-11-13.md).
+**Cómo leerlos.** El [índice comentado](../../docs/fase1-iso27001/index.md) explica para qué existe cada pieza y en qué orden leerlas. Qué se aprobó en la línea base y qué cambió respecto de las entregas anteriores: [línea base de cierre de la Fase 1](../../docs/fase1-iso27001/linea_base_2026-11-13.md). Qué acortó la versión 2.1: [revisión editorial de 22/12/2026](../../docs/fase1-iso27001/revision_editorial_2026-12-22.md).
 
 **Sobre los registros en Excel.** El libro es el registro; su PDF es una vista de lectura con la misma plantilla que los documentos Word, porque una tabla de dieciocho columnas impresa en una página no se puede leer. Los ficheros `riesgos.csv` y `controles.csv` del [validador](../../tool/convergence-check/README.md) se exportan de SGSI-REG-001/002, y `check_corpus.py` comprueba en cada cambio que siguen siendo idénticos al Excel.
 

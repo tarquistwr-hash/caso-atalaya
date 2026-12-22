@@ -1,5 +1,7 @@
 # Línea base 2.0 — cierre de la Fase 1
 
+> **Nota de 22/12/2026.** Las secciones, anexos y figuras que cita este documento son los de la versión 2.0, conservada en el [histórico](../../deliverables/fase1/historico/2026-11-13/README.md). Los textos vigentes son los de la [revisión editorial 2.1](revision_editorial_2026-12-22.md).
+
 **13/11/2026.** Este documento resume qué aprobó el Comité de Seguridad Convergente al cerrar la Fase 1 y qué cambió respecto de la entrega de 27/09/2026. La sesión y sus acuerdos son parte del escenario ficticio; no existe acta con contenido ni se simula ninguna evidencia de operación.
 
 ## Acuerdos de la sesión

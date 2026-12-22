@@ -22,7 +22,7 @@ python -m pytest -q
 
 | Archivo | Función |
 |---|---|
-| `riesgos.csv` | 25 escenarios de REG-001/002 v2.0, con dominios y justificación. |
+| `riesgos.csv` | 25 escenarios de REG-001/002 v2.1, con dominios y justificación. |
 | `controles.csv` | 64 controles al corte 24/07/2026. Ninguno IMPLEMENTADO. |
 | `controles_junio.csv` | Simulación a 30/06/2027: comparte metadatos, pero modifica deliberadamente estado, evidencia y fecha de verificación. |
 | `check_corpus.py` | Contrasta fórmulas del Excel, exportación y estados de la SoA. `--exportar` actualiza los dos CSV de corte; no modifica la simulación. |
