@@ -3,15 +3,15 @@
 | Campo | Valor |
 |---|---|
 | Código | ESC-001 |
-| Versión | 2.3 |
+| Versión | 2.4 |
 | Estado | Vigente |
 | Clasificación | Pública — aprobada expresamente para difusión exterior por ser escenario ficticio |
 | Propietario | Comité de Seguridad Convergente |
 | Autor | Alejandro Tarquis Melgares |
 | Fecha de emisión | 03/04/2026 |
-| Fecha de aprobación | 13/11/2026 |
+| Fecha de aprobación | 22/12/2026 |
 | Aprobado por | Comité de Seguridad Convergente |
-| Registro de aprobación | Acta del Comité de 13/11/2026 (línea base 2.0; aprobación dentro de la ficción) |
+| Registro de aprobación | Acta del Comité de 13/11/2026 (línea base 2.0; aprobación dentro de la ficción). La versión 2.4 es una revisión editorial autorizada por el autor el 22/12/2026 |
 
 **Historial de versiones**
 
@@ -21,10 +21,11 @@
 | 0.2 | 07/04/2026 | Principal irlandés con pasado penal juvenil; hijo mayor influencer; estructura patrimonial Irlanda↔España |
 | 0.3 | 09/04/2026 | Corrección de cronología familiar |
 | 1.0 | 10/04/2026 | Cierre del escenario como base de la Fase 1 |
-| 2.0 | 24/07/2026 | **Revisión de criterio de campo.** Salto de versión entera conforme a SGSI-DOC-002 §3: la reescritura del detonante y de la cadena de detección cambia el escenario sobre el que se construye todo el sistema, que es a esta ficha lo que el alcance es al SGSI. Es el único cambio de entero del ciclo, y por eso se declara.  Reescritura del detonante: el instigador pasa de figura del entorno de Dublín a antiguo promotor deportivo con discrepancia económica, y ejecuta a través de un intermediario local. Reescritura de la cadena de detección: por reconocimiento de un vehículo, no por análisis. Desidentificación reforzada. Alta de la sección 8 (los fallos de ejecución), aportación directa de campo que reorienta el catálogo de riesgos. Cierre de los puntos que la v1.0 dejaba abiertos a revisión |
+| 2.0 | 24/07/2026 | **Revisión de criterio de campo.** Salto de versión entera conforme a SGSI-DOC-002 §3: la reescritura del detonante y de la cadena de detección cambia el escenario sobre el que se construye todo el sistema, que es a esta ficha lo que el alcance es al SGSI. Es el único cambio de entero del ciclo, y por eso se declara.  Reescritura del detonante: el instigador pasa a ser un antiguo promotor deportivo con discrepancia económica, y ejecuta a través de un intermediario local. Reescritura de la cadena de detección: por reconocimiento de un vehículo, no por análisis. Desidentificación reforzada. Alta de la sección 8 (los fallos de ejecución), aportación directa de campo que reorienta el catálogo de riesgos. Cierre de los puntos que la v1.0 dejaba abiertos a revisión |
 | 2.1 | 24/07/2026 | Revisión de coherencia con el resto del corpus. Corrección de la ventana temporal de los títulos en §1, que §12 declaraba retirada y seguía presente. Precisión de la composición de la estructura de Atalaya (§4): nueve personas, de las cuales siete empleados y dos externos estables, que es lo que sostiene el resto del sistema. Atribución de la administración de la domótica al MSP (§5), coherente con los cinco documentos que se apoyan en ella. Fechado del cuasi-incidente (§7). Cierre en §10 de la identidad de la representante de la propiedad. Corrección de la referencia cruzada del registro de revisión. Cabecera de control documental alineada con SGSI-DOC-002 §2 y §3 |
 | 2.2 | 12/10/2026 | Corrección de §11: se retira la clasificación jurídica anticipada de la futura herramienta de IA; se determinará sobre su uso concreto. |
 | 2.3 | 13/11/2026 | Línea base de cierre de la Fase 1. Convención de nomenclatura: también el informe ejecutivo designa a los miembros de la familia por su rol. Sin cambios en los hechos del escenario. |
+| 2.4 | 22/12/2026 | Simplificación de §12 y ajustes de redacción en §1 y en el historial. Sin cambios en los hechos del escenario. |
 
 > **Aviso:** Este escenario es íntegramente ficticio. Personas, sociedades, patrimonios y hechos son inventados y no guardan relación con ninguna persona u organización real. La verosimilitud procede de la experiencia profesional del autor en protección patrimonial, no de ningún caso concreto.
 
@@ -34,7 +35,7 @@
 
 **Sean Gallagher**, 45 años, irlandés (Dublín, barrio obrero del norte de la ciudad). Exboxeador profesional, campeón mundial en su categoría. Carrera sólida pero no de primera fila mediática. Se retira a mediados de la década siguiente a la de su debut.
 
-**Pasado oscuro (público y asumido):** a los 19 años, condena por lesiones graves tras una pelea a la salida de un pub en Dublín. Cumple 18 meses. El boxeo es su salida: la historia de redención es parte de su marca pública desde entonces y la ha contado él mismo en entrevistas. No hay más recorrido penal ni vínculos con crimen organizado. Consecuencia útil para el caso: Sean minimiza sistemáticamente los riesgos de su entorno ("yo vengo de la calle, sé cuidarme") y desprecia todo lo que suene a protocolo.
+**Pasado oscuro (público y asumido):** a los 19 años, condena por lesiones graves tras una pelea a la salida de un pub en Dublín. Cumple 18 meses. El boxeo es su salida: la historia de redención es parte de su marca pública desde entonces y la ha contado él mismo en entrevistas. No hay más recorrido penal. Consecuencia útil para el caso: Sean minimiza sistemáticamente los riesgos de su entorno ("yo vengo de la calle, sé cuidarme") y desprecia todo lo que suene a protocolo.
 
 **Relación con la tecnología: nula.** No usa email. No tiene ordenador. Todo pasa por WhatsApp y por su asistente personal. Firma lo que le ponen delante. Su única presencia digital directa es un Instagram que gestiona una agencia.
 
@@ -189,15 +190,11 @@ Esa figura es a la vez parte de la solución y un riesgo en sí misma, y el sist
 
 ## 12. Decisiones de desidentificación
 
-La v2.0 refuerza este apartado. La versión anterior situaba al instigador como figura poderosa y conocida del entorno de Dublín con capacidad de encargar vigilancia en la Costa del Sol: una combinación demasiado próxima a casos mediáticos reales, con personas vivas detrás. El riesgo no era legal sino de lectura — cualquier lector del sector habría dejado de leer el criterio técnico para averiguar de quién se hablaba.
+Los personajes son arquetipos construidos para el caso. Se han evitado nombres, cargos, fechas y circunstancias que pudieran asociarse a personas u organizaciones reales.
 
-Correcciones aplicadas:
-
-- **El instigador es un antiguo promotor deportivo**, arquetipo del género y por tanto no atribuible a nadie en concreto. Sin nombre, sin nacionalidad relevante, sin apariciones. La cuenta pendiente es económica y discutida, nunca un delito imputado.
-- **Sin combates, categorías ni fechas exactas.** Se ha retirado la referencia al peso y a la ventana temporal de los títulos, que permitían contrastar contra palmarés reales. La v2.1 completa esta retirada: la v2.0 la declaraba y la sección 1 seguía fechando los títulos.
-- **El intermediario local** no tiene ficha ni nombre: solo reputación y un vínculo conocido en la zona. Es la función lo que importa, no el personaje.
-- La condena juvenil se mantiene: es en Irlanda, por lesiones en una pelea, arquetipo del boxeador redimido, sin lectura de crimen organizado.
-- Patrimonio construido post-carrera (inmobiliario + marca), no con bolsas récord.
+- El instigador es un antiguo promotor deportivo, sin nombre ni apariciones. La cuenta pendiente es económica y discutida, nunca un delito imputado.
+- El intermediario local no tiene ficha ni nombre: importa la función, no el personaje.
+- La carrera deportiva del principal se describe sin combates, categorías ni fechas que permitan contrastarla.
 
 ---
 
