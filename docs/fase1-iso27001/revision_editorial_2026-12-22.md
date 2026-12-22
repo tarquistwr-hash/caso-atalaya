@@ -1,5 +1,7 @@
 # Revisión editorial 2.1 — 22/12/2026
 
+> **Sustituida el mismo día por la [línea base 3.0](linea_base_2026-12-22.md)**, que corrige los problemas de fondo que esta revisión dejó pendientes. Los ficheros 2.1 están en el [histórico](../../deliverables/fase1/historico/2026-12-22_v2_1/README.md).
+
 Los documentos de la línea base 2.0 eran demasiado largos: repetían reglas de otros documentos y mezclaban la norma con su explicación. La versión 2.1 deja la regla y quita la repetición. La aprobación del Comité es parte del escenario ficticio.
 
 **El estado del caso no cambia: sigue siendo el de 13/11/2026.** Esta revisión no informa de lo ocurrido desde entonces. Los plazos que vencen entre ambas fechas (NC-2026-001 y HD-11) aparecen tal como se aprobaron en noviembre; su seguimiento no se ha hecho aquí.

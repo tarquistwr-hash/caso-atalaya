@@ -1,6 +1,6 @@
 # Cobertura de los dominios aplicables
 
-SGSI-DOC-004 §6, versión 2.1. La regla no cambia desde la versión 2.0, de 13/11/2026.
+SGSI-DOC-004 §6, versión 3.0. La regla no cambia desde la versión 2.0, de 13/11/2026.
 
 Se analizan siempre los dominios físico y digital. La cobertura se exige solo en los que intervengan en cada escenario Alto o Crítico. Los controles disponibles no determinan los dominios del escenario.
 

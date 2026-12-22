@@ -2,7 +2,7 @@
 
 Este documento recoge las decisiones que definen el SGSI del caso y el razonamiento detrás de cada una. Es la pieza que distingue este trabajo de una plantilla rellenada: cualquiera puede descargar un kit de documentos 27001; lo que no viene en el kit es por qué cada cosa es como es **en este contexto**.
 
-Las secciones 1 a 18 y 22 son decisiones de diseño. Las secciones 19 a 21 y 23 a 26 cuentan cómo se revisó el sistema y qué encontró cada revisión, incluidas las dos veces en que hubo que corregir una decisión anterior: la regla de convergencia (sección 24) y el calendario (sección 25). Describen el sistema tal como quedó aprobado en la línea base 2.0 de 13/11/2026.
+Las secciones 1 a 18 y 22 son decisiones de diseño. Las secciones 19 a 21 y 23 a 27 cuentan cómo se revisó el sistema y qué encontró cada revisión, incluidas las dos veces en que hubo que corregir una decisión anterior: la regla de convergencia (sección 24) y el calendario (sección 25). Las secciones 1 a 26 describen el sistema tal como quedó aprobado en la línea base 2.0 de 13/11/2026; la 27, lo que corrigió la [línea base 3.0](linea_base_2026-12-22.md).
 
 ---
 
@@ -245,6 +245,16 @@ HD-06 se cierra, porque su acción —la comprobación automática de coherencia
 **Por qué:** en cuatro meses algunos documentos acumularon once versiones, varias aprobadas el mismo día, y las últimas revisiones se habían añadido como párrafos al final de cada documento —«Revisión de septiembre:», «Seguimiento 27/09/2026»— en lugar de integrarse en la sección que modificaban. El control documental existe para que un lector sepa qué está vigente, no para demostrar cuántas veces se ha corregido. Un procedimiento se escribe en presente; lo que cambió y cuándo va en el historial.
 
 La regla queda escrita en SGSI-DOC-002 §3: una línea base aprobada por el Comité incrementa el entero de la versión en todos los documentos que la integran, y el historial resume lo anterior. Los seis registros en Excel conservan su libro editable y se publican además como PDF de lectura con la misma plantilla que los documentos Word, porque una tabla de dieciocho columnas impresa en una página no la lee nadie.
+
+## 27. Lo que se veía mal al leerlo entero
+
+**Decisión:** la línea base 3.0 corrige lo que la documentación afirmaba sin poder sostenerlo. Los dieciséis planes quedan en residual Alto, los riesgos Críticos tienen una contención a 30 días, cada propietario firma lo suyo y nada figura como cumplido o implementado sin evidencia.
+
+**Por qué:** al acortar los textos se vieron juntas frases que antes estaban lejos. Cuatro planes bajaban a probabilidad 1, que la propia metodología reserva a los escenarios sin ninguna condición de exposición, con un principal que seguirá siendo famoso. Los riesgos Críticos exigían tratamiento «inmediato» y seis de sus planes duraban seis meses. Dos planes agrupaban riesgos de dos propietarios y solo había firmado uno: es una no conformidad (NC-2026-005), aunque el error fuera de forma. Y a los invitados no se les informaba de que se anota su nombre, que el RGPD exige.
+
+El cargo también estaba mal. En la Ley 5/2014, el jefe de seguridad pertenece a la plantilla de una empresa de seguridad (art. 35); quien dirige la seguridad de una empresa que no lo es ejerce como director de seguridad (art. 36). Atalaya es lo segundo.
+
+**Limitación que se mantiene:** el director de seguridad responde de ocho de los dieciséis planes. En una estructura de nueve personas no hay a quién repartirlos sin fingir. Se declara y se vigila en la revisión mensual de plazos.
 
 ## El caso frente a los datos del sector
 

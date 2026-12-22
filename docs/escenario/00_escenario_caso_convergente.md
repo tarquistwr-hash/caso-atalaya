@@ -3,7 +3,7 @@
 | Campo | Valor |
 |---|---|
 | Código | ESC-001 |
-| Versión | 2.4 |
+| Versión | 2.5 |
 | Estado | Vigente |
 | Clasificación | Pública — aprobada expresamente para difusión exterior por ser escenario ficticio |
 | Propietario | Comité de Seguridad Convergente |
@@ -11,7 +11,7 @@
 | Fecha de emisión | 03/04/2026 |
 | Fecha de aprobación | 22/12/2026 |
 | Aprobado por | Comité de Seguridad Convergente |
-| Registro de aprobación | Acta del Comité de 13/11/2026 (línea base 2.0; aprobación dentro de la ficción). La versión 2.4 es una revisión editorial autorizada por el autor el 22/12/2026 |
+| Registro de aprobación | Acta del Comité de 13/11/2026 (línea base 2.0; aprobación dentro de la ficción). La versión 2.5 se aprobó con la línea base 3.0 (acta del Comité de 22/12/2026) |
 
 **Historial de versiones**
 
@@ -26,6 +26,7 @@
 | 2.2 | 12/10/2026 | Corrección de §11: se retira la clasificación jurídica anticipada de la futura herramienta de IA; se determinará sobre su uso concreto. |
 | 2.3 | 13/11/2026 | Línea base de cierre de la Fase 1. Convención de nomenclatura: también el informe ejecutivo designa a los miembros de la familia por su rol. Sin cambios en los hechos del escenario. |
 | 2.4 | 22/12/2026 | Simplificación de §12 y ajustes de redacción en §1 y en el historial. Sin cambios en los hechos del escenario. |
+| 2.5 | 22/12/2026 | El cargo de jefe de seguridad pasa a director de seguridad habilitado, que es la figura de la Ley 5/2014 para una empresa que no es de seguridad. Sin otros cambios. |
 
 > **Aviso:** Este escenario es íntegramente ficticio. Personas, sociedades, patrimonios y hechos son inventados y no guardan relación con ninguna persona u organización real. La verosimilitud procede de la experiencia profesional del autor en protección patrimonial, no de ningún caso concreto.
 
@@ -91,7 +92,7 @@ graph TD
 | Asistente personal del principal | Irlandesa, viaja con Sean | Acceso a agenda, viajes y dispositivos. Es el "interfaz digital" de Sean: su email, sus firmas, sus claves |
 | Asistente administrativa | Española | Gestión documental en papel, sin criterios de clasificación ni inventario |
 | Property manager | Español, gestiona inmuebles ES | Llaves, códigos, relación con contratas. Contrata obras sin preaviso ni acreditación. Titular de las cuentas de geolocalización de fabricante de los vehículos |
-| Jefe de seguridad | Español, ex-FCS, 4 años en el puesto | Seguridad física; sin visibilidad de lo digital. **Conocimiento local del entorno que no está escrito en ningún sitio** |
+| Director de seguridad | Español, ex-FCS, habilitado como director de seguridad, 4 años en el puesto | Seguridad física; sin visibilidad de lo digital. **Conocimiento local del entorno que no está escrito en ningún sitio** |
 | House manager | Filipina, 6 años con la familia | Coordina personal doméstico (4 personas vía agencia) |
 | *Escolta/conductor ×2* | *Externos de empresa de seguridad, estables* | *Rotación baja pero contrato mercantil. Retrasos recurrentes en las recogidas* |
 

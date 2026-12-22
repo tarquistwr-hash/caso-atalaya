@@ -59,7 +59,7 @@ flowchart TB
 
 Las seis semanas de contacto pertenecen al relato del escenario; no representan una reducción de tiempo demostrada. El tratamiento pretende anticipar la detección, pero no se acredita una mejora temporal ni eficacia operativa.
 
-**Riesgo residual previsto: Alto (8).** La aceptación por el jefe de seguridad y la ratificación por el Comité se conservan como decisiones narrativas históricas del caso, no como evidencia de reuniones celebradas, eficacia operativa o reducción alcanzada. Esta revisión editorial no revalora el residual ni altera el estado de aceptación de PT-01 en el registro. El tratamiento pretende dificultar la cadena y anticipar la detección; su resultado debe verificarse tras la implantación.
+**Riesgo residual previsto: Alto (8).** La aceptación por el director de seguridad y la ratificación por el Comité se conservan como decisiones narrativas históricas del caso, no como evidencia de reuniones celebradas, eficacia operativa o reducción alcanzada. Esta revisión editorial no revalora el residual ni altera el estado de aceptación de PT-01 en el registro. El tratamiento pretende dificultar la cadena y anticipar la detección; su resultado debe verificarse tras la implantación.
 
 ---
 

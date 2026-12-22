@@ -1,20 +1,20 @@
 # Fase 1 — SGSI ISO/IEC 27001 · Índice de la documentación
 
-**Estado: revisión editorial 2.1, aprobada por el Comité de Seguridad Convergente el 22/12/2026** (aprobación dentro del escenario ficticio). Es la línea base 2.0 de 13/11/2026 con los textos acortados. Diecinueve documentos vigentes y uno, el anexo del proveedor informático, en Borrador hasta su firma. Los documentos formales, en Word o Excel y en PDF, están en [`deliverables/fase1/vigente/`](../../deliverables/fase1/README.md). Este índice explica qué hace cada pieza y en qué orden leerla.
+**Estado: línea base 3.0, aprobada por el Comité de Seguridad Convergente el 22/12/2026** (aprobación dentro del escenario ficticio). Diecinueve documentos vigentes y uno, el anexo del proveedor informático, en Borrador hasta su firma. Los documentos formales, en Word o Excel y en PDF, están en [`deliverables/fase1/vigente/`](../../deliverables/fase1/README.md). Este índice explica qué hace cada pieza y en qué orden leerla.
 
 > **El sistema está en implantación, no operado.** Los datos de estado de los controles son los del corte de 24/07/2026, confirmados sin variación el 13/11/2026: ningún control del registro de riesgos ha alcanzado el estado IMPLEMENTADO y, aplicando literalmente la definición de cobertura efectiva de la metodología, ningún escenario la alcanza todavía. Un sistema que presume de una regla verificable tiene que decir cuándo aún no la cumple.
 
-> **Hay cuatro no conformidades abiertas, una de ellas mayor.** Entre julio y noviembre el diseño se revisó cuatro veces y no se implantó nada; los primeros plazos vencieron. La línea base lo registra en lugar de mover las fechas: está en SGSI-REG-006 y explicado en [decisiones.md, sección 25](decisiones.md).
+> **Hay cinco no conformidades abiertas, una de ellas mayor.** Entre julio y noviembre el diseño se revisó cuatro veces y no se implantó nada; los primeros plazos vencieron. La línea base lo registra en lugar de mover las fechas: está en SGSI-REG-006 y explicado en [decisiones.md, sección 25](decisiones.md).
 
 > **Sobre la clasificación.** Los documentos van marcados «Interna», «Confidencial» o «Restringida» porque esa es su clasificación dentro de la ficción: una Declaración de Aplicabilidad o un registro de riesgos reales no se publican. Este repositorio puede mostrarlos porque el caso es ficticio.
 
 ## Orden de lectura recomendado
 
-Si solo vas a leer tres cosas: el [escenario](../escenario/00_escenario_caso_convergente.md), las [decisiones de diseño](decisiones.md) y el [informe ejecutivo para la propiedad](../../deliverables/fase1/vigente/SGSIINF001_Informe_Ejecutivo_Propiedad_v2_1.pdf). Ahí está el caso; el resto es el sistema.
+Si solo vas a leer tres cosas: el [escenario](../escenario/00_escenario_caso_convergente.md), las [decisiones de diseño](decisiones.md) y el [informe ejecutivo para la propiedad](../../deliverables/fase1/vigente/SGSIINF001_Informe_Ejecutivo_Propiedad_v3_0.pdf). Ahí está el caso; el resto es el sistema.
 
 Si quieres ver la regla funcionando en lugar de leerla, el validador está en [`tool/convergence-check/`](../../tool/convergence-check/README.md): lee el registro de riesgos exportado a CSV y devuelve, escenario a escenario, si alcanza cobertura efectiva en sus dominios aplicables.
 
-Qué se aprobó al cerrar la fase y qué cambió respecto de las entregas anteriores: [línea base de cierre de la Fase 1](linea_base_2026-11-13.md). Qué acortó la versión 2.1: [revisión editorial de 22/12/2026](revision_editorial_2026-12-22.md).
+Qué se aprobó al cerrar la fase y qué cambió respecto de las entregas anteriores: [línea base de cierre de la Fase 1](linea_base_2026-11-13.md). Qué acortó la versión 2.1: [revisión editorial de 22/12/2026](revision_editorial_2026-12-22.md). Qué corrige la 3.0: [línea base 3.0](linea_base_2026-12-22.md).
 
 ## Documentos del sistema
 
@@ -40,11 +40,11 @@ Qué se aprobó al cerrar la fase y qué cambió respecto de las entregas anteri
 
 | Código | Registro | Contenido |
 |---|---|---|
-| SGSI-REG-001/002 | Registro de riesgos y plan de tratamiento | 25 escenarios valorados, cada uno con sus dominios justificados; 64 controles, uno por fila, con dominio, estado, evidencia, periodicidad y alcance; 16 planes con su residual aceptado por el propietario del riesgo y ratificado por el Comité en los doce que cierran en Alto |
+| SGSI-REG-001/002 | Registro de riesgos y plan de tratamiento | 25 escenarios valorados, cada uno con sus dominios justificados; 64 controles, uno por fila, con dominio, estado, evidencia, periodicidad y alcance; 16 planes con su residual aceptado por el propietario del riesgo y ratificado por el Comité: los dieciséis cierran en Alto |
 | SGSI-REG-003 | Declaración de Aplicabilidad | 93 controles del Anexo A: 83 aplicables y 10 excluidos, justificados uno a uno. Cada aplicable traza a un control del registro (50), a un documento (20) o consta como deuda documental (13) |
 | SGSI-REG-004 | Cuaderno único de indicios | Estructura del registro y de la revisión semanal de correlación, con una reconstrucción condicional del cuasi-incidente. Sin entradas reales |
 | SGSI-REG-005 | Requisitos legales | RGPD y LOPDGDD, videovigilancia, seguridad privada, fiscal España-Irlanda, límites al pago en efectivo y coordinación con contratas; NIS2 y DORA evaluados y descartados por escrito |
-| SGSI-REG-006 | No conformidades y deuda de diseño | Once hallazgos de diseño (cuatro cerrados, tres abiertos y cuatro convertidos) y cuatro no conformidades abiertas, con causa, acción, responsable, plazo y verificación de eficacia |
+| SGSI-REG-006 | No conformidades y deuda de diseño | Once hallazgos de diseño (cuatro cerrados, tres abiertos y cuatro convertidos) y cinco no conformidades abiertas, con causa, acción, responsable, plazo y verificación de eficacia |
 | SGSI-REG-008 | Registro de Actividades de Tratamiento | Diez tratamientos de datos personales (T-01 a T-10), con responsable, encargado, finalidad, base jurídica, conservación y medidas |
 
 ## Diagramas

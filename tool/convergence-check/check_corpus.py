@@ -13,8 +13,8 @@ from project import cargar, clasificacion, ESCALAS
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 ENTREGA = ROOT / "deliverables/fase1/vigente"
-REG = ENTREGA / "SGSIREG001002_Registro_y_Plan_Riesgos_v2_1.xlsx"
-SOA = ENTREGA / "SGSIREG003_Declaracion_Aplicabilidad_v2_1.xlsx"
+REG = ENTREGA / "SGSIREG001002_Registro_y_Plan_Riesgos_v3_0.xlsx"
+SOA = ENTREGA / "SGSIREG003_Declaracion_Aplicabilidad_v3_0.xlsx"
 RFIELDS = ["codigo", "titulo", "dominios", *ESCALAS, "propietario", "justificacion_dominios"]
 CFIELDS = ["id_control", "id_riesgo", "descripcion", "dominio", "estado", "evidencia", "periodicidad_dias", "fecha_ultima_verificacion", "alcance_cobertura", "condicion"]
 SIMULADOS = {"estado", "evidencia", "fecha_ultima_verificacion"}
@@ -90,9 +90,9 @@ def comprobar_soa(controles):
                 else:
                     raise ValueError(f"SoA {codigo}: {estado}, registro {minimo}")
         elif codigo=="8.14":
-            if estado!="IMPLEMENTADO" or "Contrato" not in traza:
+            if estado!="PARCIAL" or "Contrato" not in traza:
                 raise ValueError("SoA A.8.14: excepción contractual alterada; revisar")
-            excepciones.append("A.8.14: contrato de tercero, sin control propio del registro")
+            excepciones.append("A.8.14: PARCIAL por contrato de tercero (solo nube), sin control propio del registro")
         elif aplicable=="Sí" and not traza:
             raise ValueError(f"SoA {codigo}: falta traza; declarar deuda si procede")
     aplicables = sum(r[2]=="Sí" for r in filas)
